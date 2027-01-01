@@ -72,8 +72,8 @@ VeriText/
 - [x] ANN model training
 - [x] LSTM model training
 - [x] Model saving
-- [ ] Streamlit application
-- [ ] Hugging Face deployment
+- [x] Streamlit application
+- [x] Hugging Face deployment
 
 ## Future Improvements
 
