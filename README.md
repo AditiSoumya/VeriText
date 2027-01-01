@@ -1,52 +1,43 @@
 # VeriText – AI-Generated Text Detection System
 
-VeriText is a machine learning and deep learning-based text classification project designed to distinguish between human-written and AI-generated text.
+**VeriText** is a machine learning and deep learning-based application designed to classify text as either human-written or AI-generated.
 
-The project uses Word2Vec for text representation and compares Artificial Neural Network (ANN) and Long Short-Term Memory (LSTM) models for classification.
+It uses Word2Vec embeddings and deep learning models, including Artificial Neural Networks (ANN) and Long Short-Term Memory (LSTM), to explore AI-generated text detection.
 
-## Project Overview
+## 🚀 Live Demo
 
-With the increasing use of generative AI tools, distinguishing human-written content from AI-generated content has become an important challenge.
+[Try VeriText](PASTE_YOUR_RENDER_URL_HERE)
 
-VeriText explores this problem through natural language processing and deep learning techniques.
+## ✨ Features
 
-## Models Implemented
+- AI-generated vs. human-written text classification.
+- Text preprocessing using NLTK.
+- Word2Vec-based text representation.
+- LSTM-based prediction.
+- Interactive Streamlit web interface.
+- Prediction confidence score.
 
-- Word2Vec – Word embedding and text representation.
-- Artificial Neural Network (ANN) – Binary text classification.
-- Long Short-Term Memory (LSTM) – Binary text classification.
-
-## Model Performance
+## 🧠 Models Implemented
 
 | Model | Accuracy |
 |---|---:|
 | ANN | 98.45% |
 | LSTM | 98.47% |
 
-*These are the reported test accuracies from the current notebook experiment.*
+*Reported test accuracies from the current notebook experiment. These results are dataset-dependent and do not guarantee real-world detection accuracy.*
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
-- Pandas
-- NumPy
-- NLTK
-- Gensim
 - TensorFlow / Keras
-- Matplotlib
-- Seaborn
-- Word2Vec
-- Google Colab
+- Gensim (Word2Vec)
+- NLTK
+- NumPy
+- Pandas
+- Scikit-learn
+- Streamlit
 
-## Dataset
-
-The project uses a dataset containing human-written and AI-generated text.
-
-The dataset includes:
-- `text`: Text content.
-- `generated`: Classification label (0 = Human, 1 = AI).
-
-## Project Structure
+## 📂 Project Structure
 
 ```text
 VeriText/
@@ -56,38 +47,56 @@ VeriText/
 │   ├── lstm_model.keras
 │   └── word2vec.model
 │
-├── notebooks/
-│
 ├── app.py
 ├── requirements.txt
 ├── Dockerfile
+├── .python-version
 └── README.md
 ```
 
-## Current Status
+## ⚙️ Run Locally
 
-- [x] Dataset loading and exploration
-- [x] Text preprocessing
-- [x] Word2Vec embeddings
-- [x] ANN model training
-- [x] LSTM model training
-- [x] Model saving
-- [x] Streamlit application
-- [x] Hugging Face deployment
+1. Clone the repository:
 
-## Future Improvements
+```bash
+git clone https://github.com/AditiSoumya/VeriText.git
+cd VeriText
+```
 
-- Develop an interactive web interface.
-- Compare additional machine learning models.
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application:
+
+```bash
+streamlit run app.py
+```
+
+4. Open the local URL displayed in your terminal.
+
+## 📊 Dataset
+
+The project uses a dataset containing human-written and AI-generated text.
+
+- `text`: Text content.
+- `generated`: Target label (0 = Human, 1 = AI).
+
+## 🔮 Future Improvements
+
 - Evaluate precision, recall and F1-score.
-- Test performance on external datasets.
+- Test on independent external datasets.
+- Improve generalisation across different AI language models.
+- Explore sequence-based text representations.
 - Improve model interpretability.
 
-## Author
+## 👩‍💻 Author
 
 **Aditi Soumya**
 
-GitHub: [AditiSoumya](https://github.com/AditiSoumya)
+GitHub: [@AditiSoumya](https://github.com/AditiSoumya)
 
 ---
 
